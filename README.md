@@ -477,12 +477,3 @@ Built for hackathons and MVPs. Simple, fast, and production-ready.
 | API Integration | ✅ Ready | `api-config.js` + Hooks | Axios |
 | Documentation | ✅ Complete | Root directory | Markdown |
 
-**Total Setup Time**: ~15 minutes  
-**Lines of Backend Code**: ~600  
-**API Endpoints**: 10+  
-**Database Models**: 2  
-
----
-
-**Start screening resumes like an AI! 🤖**
-# Resume_Screening_System
